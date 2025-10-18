@@ -1,6 +1,6 @@
 ///////////////////////////////////////////////////////////////////////////////////////////
 //
-// File name   :  LinkedList_Reverse_Space.c
+// File name   :  LinkedList_ReverseSpace.c
 // Description :  Reverses a singly linked list using extra space (array) with O(N) time 
 //                and O(N) space complexity.
 // Author      :  Ishwari Pravin Jadhav
