@@ -18,6 +18,7 @@ All programs are **self-contained**, **commented**, and **organized** for easy u
 ---
 
 ## 📁 Folder Structure
+```bash
 **Advanced Logic Building**/
 │
 ├── **C Programs**/
@@ -33,7 +34,7 @@ All programs are **self-contained**, **commented**, and **organized** for easy u
 │ ├── Bitwise and Logical Problems
 │ ├── Dynamic Concepts
 │ └── File Handling and Encryption
-
+```
 
 ---
 
@@ -77,6 +78,7 @@ gcc FileName.c -o FileName
 ## 🧾 Program Header Format
 Every program follows a consistent documentation structure:
 
+```c
 /////////////////////////////////////////////////////////////////////////////////////////
 //
 // File Name   :  ProgramName.java / ProgramName.c
@@ -85,6 +87,7 @@ Every program follows a consistent documentation structure:
 // Date        :  DD/MM/YYYY
 //
 /////////////////////////////////////////////////////////////////////////////////////////
+```c
 
 ---
 
