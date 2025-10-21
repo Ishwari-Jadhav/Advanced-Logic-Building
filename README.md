@@ -19,16 +19,16 @@ All programs are **self-contained**, **commented**, and **organized** for easy u
 
 ## 📁 Folder Structure
 ```
-**Advanced Logic Building**/
+Advanced Logic Building/
 │
-├── **C Programs**/
+├── C Programs/
 │ ├── Dynamic Array Handling
 │ ├── Linked List Operations
 │ ├── Bitwise Operations
 │ ├── Mathematical Logic
 │ └── String Manipulation
 │
-├── **Java Programs**/
+├── Java Programs/
 │ ├── Number Checking (Prime, Armstrong, Strong, etc.)
 │ ├── String and Array Handling
 │ ├── Bitwise and Logical Problems
@@ -93,8 +93,8 @@ Every program follows a consistent documentation structure:
 
 ## 🧑‍💻 Author
 ```
-**Ishwari Pravin Jadhav**
-Advanced Logic Building — **C & Java Programs**
+Ishwari Pravin Jadhav
+Advanced Logic Building — C & Java Programs
 2025
 ```
 
