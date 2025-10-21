@@ -92,9 +92,11 @@ Every program follows a consistent documentation structure:
 ---
 
 ## 🧑‍💻 Author
+```c
 **Ishwari Pravin Jadhav**
 Advanced Logic Building — **C & Java Programs**
 2025
+```
 
 ---
 
