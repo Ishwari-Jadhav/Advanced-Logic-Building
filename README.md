@@ -12,6 +12,7 @@ Each program focuses on developing fundamental programming concepts such as:
 - Data structures (Linked List, Dynamic Memory Allocation)  
 - Encryption and Decryption  
 - Optimization techniques
+- File Handling (creating, reading, writing, appending, and analyzing files)
 
 All programs are **self-contained**, **commented**, and **organized** for easy understanding and learning.
 
@@ -26,7 +27,8 @@ Advanced Logic Building/
 │ ├── Linked List Operations
 │ ├── Bitwise Operations
 │ ├── Mathematical Logic
-│ └── String Manipulation
+│ ├── String Manipulation
+│ └── File Handling
 │
 ├── Java Programs/
 │ ├── Number Checking (Prime, Armstrong, Strong, etc.)
@@ -48,6 +50,7 @@ Advanced Logic Building/
 - **Encryption & Decryption** (Ceaser Cipher, XOR method)  
 - **IP Address Formation & Splitting**  
 - **Generic and Optimized Logic Implementation**
+- **File Handling in C** (create, read, write, append, file size calculation, character counting)
 
 ---
 
@@ -101,8 +104,8 @@ Advanced Logic Building — C & Java Programs
 ---
 
 ## 🔖 Tags
-C, Java, LogicBuilding, DataStructures, Bitwise, Arrays, Strings, Algorithms, Encryption, ProgrammingPractice.
+C, Java, LogicBuilding, DataStructures, Bitwise, Arrays, Strings, Algorithms, Encryption, FileHandling, ProgrammingPractice.
 
 ---
 
-> 💡 *Advanced Logic Building : A collection of advanced logic-building programs demonstrating problem-solving and clean coding practices.*
+> 💡 *Advanced Logic Building : A collection of advanced logic-building programs demonstrating problem-solving, file handling, and clean coding practices.*
